@@ -128,4 +128,4 @@ The goal is to learn Rust async and performance fundamentals, not just CRUD APIs
 
 ## License
 
-[MIT Licensed](github.com/catc0de1/axum-metrics-api?tab=MIT-1-ov-file)
+[MIT Licensed](https://github.com/catc0de1/axum-metrics-api?tab=MIT-1-ov-file)
